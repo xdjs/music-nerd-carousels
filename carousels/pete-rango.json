@@ -1,0 +1,129 @@
+{
+  "artist": "Pete Rango",
+  "angle": "archival ramp into new work (KILL EM)",
+  "pass": "public data only: Music Nerd chat + profile page Instagram images + Deezer",
+  "assets": "research/pete-rango",
+  "caption": "Pete Rango has been behind the sound for a long time. Here's a little bit you should know… 🎛️\n\nSupport him: remix KILL EM, buy on Bandcamp, find him on Subvert. Links in our bio.\n\n@p3t3rango",
+  "slides": [
+    {
+      "layout": "photo",
+      "image": "images/night-drive.jpg",
+      "headline": "You've probably heard Pete Rango without knowing it.",
+      "caption": "Music Nerd",
+      "brand": true,
+      "sources": []
+    },
+    {
+      "layout": "photo",
+      "image": "images/childhood.jpg",
+      "headline": "He was born in Bogotá, Colombia.",
+      "sub": "He taught himself guitar at nine.",
+      "caption": "From his Instagram",
+      "sources": ["https://voyagemia.com/interview/meet-peter-rango"],
+      "check": "Is this childhood photo Pete, and is it Colombia? The caption deliberately does not say."
+    },
+    {
+      "layout": "type",
+      "bigword": "FAIRFAX",
+      "headline": "At 11, his family moved to Fairfax, Virginia.",
+      "sub": "Clarinet in the school band. Then snare. Then percussion.",
+      "sources": ["https://voyagemia.com/interview/meet-peter-rango"]
+    },
+    {
+      "layout": "type",
+      "bigword": "1962",
+      "headline": "In high school he started a metal band called In Alcatraz 1962.",
+      "sub": "It's the reason he learned to record, mix and produce.",
+      "sources": ["https://voyagemia.com/interview/meet-peter-rango"]
+    },
+    {
+      "layout": "type",
+      "bigword": "2008",
+      "headline": "After one semester at VCU, he moved to Fort Myers.",
+      "sub": "He lived with his mom and found the hip-hop collective PayUp Game.",
+      "caption": "VCU · 2008",
+      "sources": ["https://voyagemia.com/interview/meet-peter-rango"]
+    },
+    {
+      "layout": "type",
+      "bigword": "MIAMI",
+      "headline": "He and Parris Pierce won a producer competition in Miami.",
+      "sub": "The win got them a meeting with The Renegades.",
+      "caption": "i-Standard Music Producers competition",
+      "sources": ["https://voyagemia.com/interview/meet-peter-rango"]
+    },
+    {
+      "layout": "credits",
+      "headline": "He made songs with artists you know.",
+      "credits": [
+        { "name": "Anderson .Paak", "detail": "Songs & demos", "image": "catalog/anderson-paak.jpg" },
+        { "name": "Kilo Kish", "detail": "Songs & demos", "image": "catalog/kilo-kish.jpg" },
+        { "name": "Foushee", "detail": "Songs & demos", "image": "catalog/foushee.jpg" },
+        { "name": "Jesse Boykins III", "detail": "Bartholomew WAVE I", "image": "catalog/jesse-boykins-iii.jpg" }
+      ],
+      "sources": ["https://voyagemia.com/interview/meet-peter-rango"]
+    },
+    {
+      "layout": "type",
+      "bigword": "LIVE",
+      "headline": "He ran live sound for Dom Kennedy, DJ Mustard, A$AP Ferg and Denzel Curry.",
+      "sources": ["https://voyagemia.com/interview/meet-peter-rango"]
+    },
+    {
+      "layout": "type",
+      "bigword": "HBO",
+      "headline": "He made \"Vi$ions\" with Cherele. It landed on HBO's Insecure.",
+      "sub": "His music has also been on Rap Sh!t and Sistas.",
+      "caption": "Insecure · S1 E6 and S3 E8",
+      "sources": ["https://voyagemia.com/interview/meet-peter-rango", "https://peterango.com"]
+    },
+    {
+      "layout": "type",
+      "bigword": "XUE",
+      "headline": "He started his own label, XUE Records.",
+      "sub": "His first release as p3t3rango was \"KIKI,\" with Cherele.",
+      "sources": ["https://www.instagram.com/p/CK6wY0KB-kP/", "https://lifechangesnetwork.com/music-producer-pete-rango-on-the-life-changes-show-ep774/"]
+    },
+    {
+      "layout": "release",
+      "image": "catalog/wild-life.jpg",
+      "headline": "He put out Wild Life.",
+      "caption": "2023 · EP",
+      "sources": ["https://www.deezer.com/artist/94933462"]
+    },
+    {
+      "layout": "photo",
+      "image": "images/colombia-quake.jpg",
+      "headline": "When a 7.4 earthquake hit Colombia, he built a way to help.",
+      "sub": "He also founded a non-profit: L.I.V., Life Is Valuable.",
+      "caption": "August 2026",
+      "sources": ["https://www.instagram.com/p/DcD2TOMSCtE/", "https://lifechangesnetwork.com/music-producer-pete-rango-on-the-life-changes-show-ep774/"]
+    },
+    {
+      "layout": "photo",
+      "image": "images/subvert.jpg",
+      "headline": "Now he co-owns the platform he releases on.",
+      "sub": "He's a founding member of Subvert, an artist-owned co-op. New music lands there first.",
+      "caption": "Subvert · 2026",
+      "sources": ["https://www.instagram.com/p/DVO9hPjkZE1/", "https://www.instagram.com/p/DYPcIMJSQPW/"]
+    },
+    {
+      "layout": "release",
+      "image": "catalog/kill-em.jpg",
+      "inset": "images/kill-em-stem-player.jpg",
+      "headline": "His newest single is \"KILL EM.\"",
+      "sub": "And he built a stem player so you can remix it.",
+      "caption": "Oct 16, 2026 · Single",
+      "insetCaption": "killem.rangolabs.co",
+      "sources": ["https://www.deezer.com/artist/94933462", "https://www.instagram.com/p/De7Znz9yRzy/"]
+    },
+    {
+      "layout": "cta",
+      "headline": "Go support Pete Rango.",
+      "actions": ["Remix KILL EM at killem.rangolabs.co", "Buy his music on Bandcamp", "Find him on Subvert"],
+      "sub": "Links in our bio.",
+      "brand": true,
+      "sources": []
+    }
+  ]
+}

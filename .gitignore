@@ -1,0 +1,5 @@
+node_modules/
+out/
+.DS_Store
+# third-party photos (collaborators via Deezer) stay local
+research/*/catalog/

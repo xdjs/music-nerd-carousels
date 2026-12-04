@@ -1,0 +1,227 @@
+{
+  "fetchedAt": "2026-12-01T16:08:14.121Z",
+  "artist": {
+    "id": "3e569150-2165-4c13-b35e-dbd329f0caa7",
+    "name": "Pete Rango",
+    "spotify": "3DmaZbBPnKSGnxYRpHobss",
+    "deezer": "94933462",
+    "bandcamp": "peterango",
+    "youtube": "peterango",
+    "youtubechannel": null,
+    "instagram": "p3t3rango",
+    "x": "p3t3rango",
+    "facebook": "p3t3rango",
+    "tiktok": null,
+    "customImage": "https://cbabvmebugudeuylronz.supabase.co/storage/v1/object/public/vault-files/profile-images/3e569150-2165-4c13-b35e-dbd329f0caa7_1785347896748.png",
+    "match_type": 0,
+    "bio": null,
+    "isExternalOnly": false,
+    "imageUrl": "https://cbabvmebugudeuylronz.supabase.co/storage/v1/object/public/vault-files/profile-images/3e569150-2165-4c13-b35e-dbd329f0caa7_1785347896748.png",
+    "matchScore": 0,
+    "linkCount": 5
+  },
+  "profileUrl": "https://musicnerd.net/artist/3e569150-2165-4c13-b35e-dbd329f0caa7",
+  "knowledgeDoc": null,
+  "timeline": {
+    "question": "Tell this artist's story in chronological order: early life, first music, key releases with years, notable collaborators and credits, press, side projects and day jobs, and what they are doing now. Include specific dates, names and places. Say when a date is unknown.",
+    "answer": "**Early life**\n- Pete Rango was born in Bogotá, Colombia, and became interested in music at nine. He taught himself guitar because he couldn't get along with his teacher [1, ¶1].\n- His family moved to Fairfax, VA when he was 11, because they were being persecuted by guerrilla forces. The birth year and move year aren't given [1, ¶1].\n- He joined the school band, playing clarinet and then snare/percussion [1, ¶1].\n\n**First music**\n- In high school he started a metal/hardcore band, In Alcatraz 1962. That led him to learn to record, mix and produce [1, ¶1].\n- He went to VCU in 2008 and got into electronic music and mashups [1, ¶1].\n- After his first semester his dad kicked him out, and he moved to his mom's in Fort Myers, FL. There he found the hip-hop collective PayUp Game and began developing artists [1, ¶1].\n- PayUp producer Parris Pierce became a main production partner. They competed twice in i-Standard's producers competition, in Atlanta and then Miami, and won in Miami. The years aren't given [1, ¶1].\n\n**Key credits and collaborators**\n- At the Miami competition they met the producer duo The Renegades. Their manager Cazz put them in sessions, which led to a song on Jesse Boykins III's EP *Bartholomew WAVE I*, with Hudson Mowhake and Abjo [1, ¶1].\n- He later placed \"Vi$ions,\" made with Cherele, on HBO's *Insecure*. The year isn't given [1, ¶1]. His site lists *Insecure* Season 1 Episode 6 and Season 3 Episode 8 [2, ¶1].\n- His site also lists syncs on *DTF St. Louis*, *Rap Sh!t* Season 2, Tyler Perry's *Sistas* and others [2, ¶1].\n- He has had songs and demos with Anderson .Paak, Kilo Kish, Father, KeithCharles, Mr. Vegas, Aaron Doh, Kendyle Paige and Foushee [1, ¶1].\n\n**Releases**\n- **\"DREAMVIBE\" (2022):** It features Eazy Elle and was recorded at Defiant Studios in Richmond. The mint ran until 12/06/22 [7, ¶1].\n- **WILD LIFE EP (2023):** It was announced for early 2023 [7, ¶1] and later posted as out now [9, ¶1]. The exact release date isn't given.\n- **\"KIKI\":** This was his first official release as p3t3rango with Cherele. It also marked his partnership with Vince Valholla and Valholla for his label XUE RECORDS. The date isn't given [16, ¶1].\n- **\"BREAKDOWN\" (2024):** The music video with Elle Symone dropped 11.08.24 [17, ¶1].\n- **LIL LIL:** This is a three-song project. The tracks are \"Off the Leash,\" \"Round N Round\" and \"Black Petal Roses\" ft. Oyabun [11, ¶1]. It was released on SuperCollector, and the date isn't given [4, ¶1].\n- He joined Metalabel on 02/21/2024 [12, ¶1].\n- He launched the $RANGO social token with p00ls. The date isn't given [15, ¶1].\n\n**Press**\n- Voyage MIA Magazine ran \"Meet Pete Rango\" on January 10, 2019 [1, ¶1].\n- He appeared as a performance guest on The LIFE CHANGES Show, Ep774. The date isn't given [5, ¶1].\n\n**Side projects and day jobs**\n- He has done freelance live audio for over four years, as of the 2019 interview. Artists included Dom Kennedy, DJ Mustard, A$AP Ferg, Denzel Curry, XXXTentacion and Kodak Black. He also worked conferences for Facebook, Instagram and Visa [1",
+    "sources": [
+      {
+        "n": 1,
+        "url": "https://voyagemia.com/interview/meet-peter-rango",
+        "title": "Meet Pete Rango – Voyage MIA Magazine | Miami City Guide"
+      },
+      {
+        "n": 2,
+        "url": "https://peterango.com",
+        "title": "Pete Rango"
+      },
+      {
+        "n": 3,
+        "url": "https://www.instagram.com/p/DVO9hPjkZE1/",
+        "title": "Untitled"
+      },
+      {
+        "n": 4,
+        "url": "https://www.instagram.com/p/DB88N0RxcbY/",
+        "title": "Untitled"
+      },
+      {
+        "n": 5,
+        "url": "https://lifechangesnetwork.com/music-producer-pete-rango-on-the-life-changes-show-ep774/",
+        "title": "Music Producer, Pete Rango on The LIFE CHANGES Show – Ep774 - LIFE CHANGES NETWORK"
+      },
+      {
+        "n": 6,
+        "url": "https://www.instagram.com/p/Ddt0lFByUN2/",
+        "title": "Untitled"
+      },
+      {
+        "n": 7,
+        "url": "https://www.instagram.com/p/ClWSmW_gg6g/",
+        "title": "Untitled"
+      },
+      {
+        "n": 8,
+        "url": "https://www.instagram.com/p/DUoPwSGEodW/",
+        "title": "Untitled"
+      },
+      {
+        "n": 9,
+        "url": "https://www.instagram.com/p/CpQKFFyDfyI/",
+        "title": "Untitled"
+      },
+      {
+        "n": 10,
+        "url": "https://www.instagram.com/p/DUTYlDnDkYy/",
+        "title": "Untitled"
+      },
+      {
+        "n": 11,
+        "url": "https://www.instagram.com/p/DBzaHPdxeCT/",
+        "title": "Untitled"
+      },
+      {
+        "n": 12,
+        "url": "https://www.metalabel.com/profile/did:mlr:7d74xogmeqbgwnfa3zmt6553",
+        "title": "Pete Rango's user profile on Metalabel"
+      },
+      {
+        "n": 13,
+        "url": "https://www.instagram.com/p/C_lWRl3xwyx/",
+        "title": "Untitled"
+      },
+      {
+        "n": 14,
+        "url": "https://www.instagram.com/p/CjWapJrr27Q/",
+        "title": "Untitled"
+      },
+      {
+        "n": 15,
+        "url": "https://www.instagram.com/p/C0Pjl5QPmi7/",
+        "title": "Untitled"
+      },
+      {
+        "n": 16,
+        "url": "https://www.instagram.com/p/CK6wY0KB-kP/",
+        "title": "Untitled"
+      },
+      {
+        "n": 17,
+        "url": "https://www.instagram.com/p/DCEnVCiRNJl/",
+        "title": "Untitled"
+      }
+    ]
+  },
+  "deezer": {
+    "picture": "https://cdn-images.dzcdn.net/images/artist/2c44fb42bf74fb6a56aab1439d01a24f/1000x1000-000000-80-0-0.jpg",
+    "fans": 8,
+    "releases": [
+      {
+        "title": "KILL EM",
+        "date": "2026-10-16",
+        "type": "single",
+        "cover": "https://cdn-images.dzcdn.net/images/cover/a6fc18e5254b48dbb44bfbb1cc68b930/1000x1000-000000-80-0-0.jpg",
+        "link": "https://www.deezer.com/album/1122000862"
+      },
+      {
+        "title": "crying on the floor (pete rango mix)",
+        "date": "2026-05-13",
+        "type": "single",
+        "cover": "https://cdn-images.dzcdn.net/images/cover/acfa689b1d7d6a9e9a6f80bf36d50d99/1000x1000-000000-80-0-0.jpg",
+        "link": "https://www.deezer.com/album/970786431"
+      },
+      {
+        "title": "rush",
+        "date": "2026-04-01",
+        "type": "single",
+        "cover": "https://cdn-images.dzcdn.net/images/cover/c1f8cb452442cd6d479f2b5107a89e79/1000x1000-000000-80-0-0.jpg",
+        "link": "https://www.deezer.com/album/928216221"
+      },
+      {
+        "title": "loved you more (Pete Rango Mix)",
+        "date": "2026-03-20",
+        "type": "single",
+        "cover": "https://cdn-images.dzcdn.net/images/cover/c0086a5e567ef7c9161d76c4f9e99887/1000x1000-000000-80-0-0.jpg",
+        "link": "https://www.deezer.com/album/942871831"
+      },
+      {
+        "title": "Time",
+        "date": "2024-12-25",
+        "type": "single",
+        "cover": "https://cdn-images.dzcdn.net/images/cover/2d1cda3d66149c274c5a782e7fcb8fc6/1000x1000-000000-80-0-0.jpg",
+        "link": "https://www.deezer.com/album/688744311"
+      },
+      {
+        "title": "4 U",
+        "date": "2024-12-03",
+        "type": "single",
+        "cover": "https://cdn-images.dzcdn.net/images/cover/8caa1039f029ffd99e73d10829f271c8/1000x1000-000000-80-0-0.jpg",
+        "link": "https://www.deezer.com/album/676631711"
+      },
+      {
+        "title": "Better",
+        "date": "2024-12-02",
+        "type": "single",
+        "cover": "https://cdn-images.dzcdn.net/images/cover/ae9432975cacc6e0c4886ddbadd46065/1000x1000-000000-80-0-0.jpg",
+        "link": "https://www.deezer.com/album/677009831"
+      },
+      {
+        "title": "OH-KAY!",
+        "date": "2024-11-16",
+        "type": "single",
+        "cover": "https://cdn-images.dzcdn.net/images/cover/e39d8e93c7118aa15803a5c94d58ff14/1000x1000-000000-80-0-0.jpg",
+        "link": "https://www.deezer.com/album/670935501"
+      },
+      {
+        "title": "Hey",
+        "date": "2023-03-14",
+        "type": "single",
+        "cover": "https://cdn-images.dzcdn.net/images/cover/e8b1e213e59f5c94e2054bb7ee54d387/1000x1000-000000-80-0-0.jpg",
+        "link": "https://www.deezer.com/album/301903347"
+      },
+      {
+        "title": "WILD LIFE EP",
+        "date": "2023-03-01",
+        "type": "ep",
+        "cover": "https://cdn-images.dzcdn.net/images/cover/4644f6812d477435ecc387171eff938b/1000x1000-000000-80-0-0.jpg",
+        "link": "https://www.deezer.com/album/411521087"
+      },
+      {
+        "title": "Por Tu Barrio",
+        "date": "2023-02-27",
+        "type": "single",
+        "cover": "https://cdn-images.dzcdn.net/images/cover/34273cc6f7fd1e64ad1745aa20419e31/1000x1000-000000-80-0-0.jpg",
+        "link": "https://www.deezer.com/album/411833247"
+      },
+      {
+        "title": "Breakdown",
+        "date": "2023-02-21",
+        "type": "single",
+        "cover": "https://cdn-images.dzcdn.net/images/cover/1bcd72069a05e13a1f15afe0bb862147/1000x1000-000000-80-0-0.jpg",
+        "link": "https://www.deezer.com/album/404600797"
+      },
+      {
+        "title": "Dreamvibe",
+        "date": "2023-02-07",
+        "type": "single",
+        "cover": "https://cdn-images.dzcdn.net/images/cover/15aff2a8e6333863596aad94cd7654e9/1000x1000-000000-80-0-0.jpg",
+        "link": "https://www.deezer.com/album/400730317"
+      },
+      {
+        "title": "strawberry sky",
+        "date": "2022-12-05",
+        "type": "single",
+        "cover": "https://cdn-images.dzcdn.net/images/cover/efa364b138969ddd0688ada4c0073a9c/1000x1000-000000-80-0-0.jpg",
+        "link": "https://www.deezer.com/album/373417557"
+      },
+      {
+        "title": "Say it",
+        "date": "2022-09-30",
+        "type": "single",
+        "cover": "https://cdn-images.dzcdn.net/images/cover/12f624d0f6440e356d4d94037ac985b3/1000x1000-000000-80-0-0.jpg",
+        "link": "https://www.deezer.com/album/355173687"
+      }
+    ]
+  }
+}

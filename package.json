@@ -1,0 +1,14 @@
+{
+  "name": "music-nerd-carousels",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "description": "Turn a Music Nerd artist profile into an Instagram story carousel.",
+  "scripts": {
+    "research": "node src/research.mjs",
+    "render": "node src/render.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.65.1"
+  }
+}
