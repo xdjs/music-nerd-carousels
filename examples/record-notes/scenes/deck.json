@@ -1,0 +1,208 @@
+{
+  "format": "record-notes",
+  "schemaVersion": 1,
+  "slug": "scenes",
+  "title": "SCENES",
+  "artist": "Sound of Fractures",
+  "caption": "During the SCENES rollout, @soundoffractures spent about 15 hours a week turning listeners’ photos and memories into artwork. A listener would hear a song, choose a photo, and write a few words about what came back to them. Jamie would sit with that submission and make something from it. The project collected 351 memories, photos, and stories.\n\nThat work changed how he made the next record. With Alone Together, a fan sent him a voice note about why music mattered to them. This time, the listener’s memory didn’t just sit next to the track. It became the starting point for the title song.\n\nBuy the postcard book: https://soundoffractures.metalabel.com/scenesbook?variantId=1\n\nBuy the digital album: https://sofractures.bandcamp.com/album/scenes\n\nDisclosure: Music Nerd’s C.Y. Lee was an executive producer on SCENES. Pete Rango also appears in the project credits.",
+  "tags": [
+    "@soundoffractures"
+  ],
+  "support": {
+    "label": "Buy the postcard book",
+    "url": "https://soundoffractures.metalabel.com/scenesbook?variantId=1",
+    "display": "soundoffractures.metalabel.com/scenesbook",
+    "placement": "If posting a cleared deck, use the book link in the Instagram bio or a Story link sticker.",
+    "checkedOn": "2026-12-07"
+  },
+  "slides": [
+    {
+      "layout": "bleed",
+      "kicker": "RECORD NOTES / SOUND OF FRACTURES",
+      "headline": [
+        "He put his daughter’s",
+        "heartbeat on a record."
+      ],
+      "body": "On his 2024 album SCENES, Sound of Fractures asked listeners to share memories of their own.",
+      "alt": "Abstract placeholder for heartbeat. Jamie Reddington put his daughter’s heartbeat on a record, then invited listeners to share their own memories for the album SCENES.",
+      "sources": [
+        {
+          "title": "Official SCENES release",
+          "url": "https://sofractures.bandcamp.com/album/scenes"
+        }
+      ],
+      "images": [
+        {
+          "file": "placeholders/heartbeat.svg",
+          "credit": "Original abstract example graphic for this repository",
+          "rights": "owned",
+          "rightsNote": "Applies only to this replacement SVG. Original deck imagery is omitted and requires separate clearance."
+        }
+      ]
+    },
+    {
+      "layout": "bleed",
+      "kicker": "THE SAMPLE / WILLOW’S HEARTBEAT",
+      "headline": [
+        "He’d forgotten",
+        "the recording."
+      ],
+      "body": "Jamie Reddington recorded Willow’s heartbeat on his phone during an early scan. He found it again in his audio notes and built the album opener around it.",
+      "alt": "Abstract placeholder for willow’s recording. Jamie recorded Willow’s heartbeat on his phone and later rediscovered it in his notes.",
+      "sources": [
+        {
+          "title": "Official Willow’s Heartbeat release",
+          "url": "https://sofractures.bandcamp.com/track/willows-heartbeat"
+        },
+        {
+          "title": "Jamie’s SCENES project retrospective",
+          "url": "https://soundoffractures.substack.com/p/beyond-streams-and-virality-a-case"
+        }
+      ],
+      "images": [
+        {
+          "file": "placeholders/willow.svg",
+          "credit": "Original abstract example graphic for this repository",
+          "rights": "owned",
+          "rightsNote": "Applies only to this replacement SVG. Original deck imagery is omitted and requires separate clearance."
+        }
+      ],
+      "bleedFade": "strong"
+    },
+    {
+      "layout": "diptych",
+      "kicker": "THE INVITATION / SCENES",
+      "headline": [
+        "Now it was your turn."
+      ],
+      "body": "Six songs came with prompts. Listeners sent Jamie a photo and a memory; he turned their submissions into art for an online gallery.",
+      "alt": "Abstract placeholder for listener prompt. Listeners sent Jamie a photo and a memory; he made them into art for an online gallery.",
+      "sources": [
+        {
+          "title": "Jamie’s SCENES project retrospective",
+          "url": "https://soundoffractures.substack.com/p/beyond-streams-and-virality-a-case"
+        }
+      ],
+      "images": [
+        {
+          "file": "placeholders/invitation.svg",
+          "credit": "Original abstract example graphic for this repository",
+          "rights": "owned",
+          "rightsNote": "Applies only to this replacement SVG. Original deck imagery is omitted and requires separate clearance."
+        },
+        {
+          "file": "placeholders/gallery.svg",
+          "credit": "Original abstract example graphic for this repository",
+          "rights": "owned",
+          "rightsNote": "Applies only to this replacement SVG. Original deck imagery is omitted and requires separate clearance."
+        }
+      ]
+    },
+    {
+      "layout": "bleed",
+      "kicker": "ONE PROMPT / BUBBLES",
+      "headline": [
+        "When did you last",
+        "feel carefree?"
+      ],
+      "body": "On “Bubbles,” you hear his family playing. That was Jamie’s memory. The prompt asked you to listen and think of a carefree moment of your own.",
+      "alt": "Abstract placeholder for bubbles. Jamie recorded his family playing. The song invited listeners to remember when they last felt carefree.",
+      "sources": [
+        {
+          "title": "Official Bubbles release",
+          "url": "https://sofractures.bandcamp.com/album/bubbles"
+        },
+        {
+          "title": "Contemporary feature on the song prompt",
+          "url": "https://www.decential.io/articles/listening-to-scenes-the-connective-experiment-from-sound-of-fractures-that-reminds-us-what-were-doing-here"
+        }
+      ],
+      "images": [
+        {
+          "file": "placeholders/bubbles.svg",
+          "credit": "Original abstract example graphic for this repository",
+          "rights": "owned",
+          "rightsNote": "Applies only to this replacement SVG. Original deck imagery is omitted and requires separate clearance."
+        }
+      ]
+    },
+    {
+      "layout": "artifact",
+      "kicker": "ONE LISTENER’S SCENE / TOTES EMOSH",
+      "headline": [
+        "A photo from the shore."
+      ],
+      "body": "A listener sent in a shoreline photo for “Totes Emosh.” Jamie made the gallery pieces by hand, spending 10 to 30 minutes on each one.",
+      "alt": "Abstract placeholder for listener submission. A listener sent Jamie a shoreline photo for “Totes Emosh.” He made pieces for the gallery by hand.",
+      "sources": [
+        {
+          "title": "Jamie’s SCENES project retrospective",
+          "url": "https://soundoffractures.substack.com/p/beyond-streams-and-virality-a-case"
+        },
+        {
+          "title": "Contemporary coverage of the gallery",
+          "url": "https://www.decential.io/articles/listening-to-scenes-the-connective-experiment-from-sound-of-fractures-that-reminds-us-what-were-doing-here"
+        }
+      ],
+      "images": [
+        {
+          "file": "placeholders/shore.svg",
+          "credit": "Original abstract example graphic for this repository",
+          "rights": "owned",
+          "rightsNote": "Applies only to this replacement SVG. Original deck imagery is omitted and requires separate clearance."
+        }
+      ]
+    },
+    {
+      "layout": "feature",
+      "kicker": "OFF THE SCREEN / PROMPTS TO REFLECT",
+      "headline": [
+        "From a song",
+        "to a postcard."
+      ],
+      "body": "Jamie printed some of the gallery pieces as postcards. You could mail one to someone and ask what it brought back for them.",
+      "alt": "Abstract placeholder for postcard. Jamie printed some of the gallery pieces as postcards you could mail.",
+      "sources": [
+        {
+          "title": "Official Metalabel project listing",
+          "url": "https://soundoffractures.metalabel.com/scenesbook?variantId=1"
+        }
+      ],
+      "images": [
+        {
+          "file": "placeholders/postcard.svg",
+          "credit": "Original abstract example graphic for this repository",
+          "rights": "owned",
+          "rightsNote": "Applies only to this replacement SVG. Original deck imagery is omitted and requires separate clearance."
+        }
+      ]
+    },
+    {
+      "layout": "support",
+      "kicker": "SUPPORT / SOUND OF FRACTURES",
+      "headline": [
+        "Buy the postcard book."
+      ],
+      "body": "Prompts to Reflect, by Sound of Fractures. You can also support him by buying the digital album.",
+      "alt": "Abstract placeholder for prompts to reflect. Support Sound of Fractures by buying the postcard book or the digital album.",
+      "sources": [
+        {
+          "title": "Official Metalabel project listing",
+          "url": "https://soundoffractures.metalabel.com/scenesbook?variantId=1"
+        },
+        {
+          "title": "Official SCENES release and credits",
+          "url": "https://sofractures.bandcamp.com/album/scenes"
+        }
+      ],
+      "images": [
+        {
+          "file": "placeholders/book.svg",
+          "credit": "Original abstract example graphic for this repository",
+          "rights": "owned",
+          "rightsNote": "Applies only to this replacement SVG. Original deck imagery is omitted and requires separate clearance."
+        }
+      ]
+    }
+  ]
+}

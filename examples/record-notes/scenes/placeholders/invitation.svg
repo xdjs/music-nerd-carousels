@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 840">
+  <rect width="960" height="840" fill="#141b25"/>
+  <g fill="none" stroke="#da9ebc" stroke-width="14" opacity=".55"><rect x="275" y="245" width="410" height="275" rx="19"/><path d="M275 290l205 127 205-127"/></g>
+  <rect x="270" y="535" width="420" height="94" rx="14" fill="#141b25"/>
+  <g fill="#fff" font-family="system-ui, sans-serif" text-anchor="middle">
+    <text x="480" y="573" font-size="22" font-weight="700">Listener prompt</text>
+    <text x="480" y="604" font-size="17" letter-spacing="2">ARTWORK PLACEHOLDER</text>
+  </g>
+</svg>

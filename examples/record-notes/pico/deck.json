@@ -1,0 +1,161 @@
+{
+  "format": "record-notes",
+  "schemaVersion": 1,
+  "slug": "pico",
+  "title": "Pico",
+  "artist": "Pico (Daniel Rincón and DJ Fitness)",
+  "caption": "Daniel Rincón bought a tape duplicator from a church in Abbotsford and used it to start a label. He wanted to put out music Vancouver was overlooking. One of Isla’s earliest releases was Innocence by Mass Marriage, the project of Vancouver noise artist Melissa Paget. Isla put her raw electronics on a run of 30 cassettes. The same label put out D. Tiffany’s deep-house cuts. Rincón didn’t want you to know what the next Isla record would sound like.\n\nPico is the duo of Rincón and his close friend Pablo Arrangoiz (DJ Fitness). A decade after Isla started dubbing tapes, the label put out their five-track, self-titled record, made between Mexico City and Miami from 2022 to 2025. A guacharaca is a grooved cane tube you scrape with a wire fork. It’s a Colombian percussion sound that turns up here in dub techno. Isla suggests playing it in an empty club or at the afters with your friends.\n\nThe 100 CDs sold out. Buy the digital record directly from @sonido_isla.\n\nMusic: Daniel Rincón and Pablo Arrangoiz. Mix: Nik Kozub. Cover art: Caterina Haddad.\nhttps://isla.bandcamp.com/album/pico",
+  "tags": [
+    "@sonido_isla",
+    "@daniel__rincon",
+    "@pablo.arrangoiz",
+    "@cate.af",
+    "@nikseven"
+  ],
+  "support": {
+    "label": "Buy the digital record",
+    "url": "https://isla.bandcamp.com/album/pico",
+    "display": "isla.bandcamp.com/album/pico",
+    "checkedOn": "2026-12-07",
+    "placement": "If posting a cleared deck, use the Bandcamp link in the bio or a Story link sticker."
+  },
+  "slides": [
+    {
+      "layout": "bleed",
+      "kicker": "RECORD NOTES / ISLA",
+      "headline": [
+        "This record label started",
+        "with a tape duplicator",
+        "from a church."
+      ],
+      "body": "It’s called Isla. Its new record, Pico, mixes Colombian percussion with dub techno.",
+      "alt": "Abstract placeholder for tape duplicator. Isla started with a tape duplicator from a church. Its record Pico mixes Colombian percussion with dub techno.",
+      "sources": [
+        {
+          "title": "Daniel Rincón interview on starting Isla",
+          "url": "https://www.powmag.net/p/daniel-rincon-nap-interview-isla"
+        },
+        {
+          "title": "Isla’s official Pico release notes and credits",
+          "url": "https://isla.bandcamp.com/album/pico"
+        }
+      ],
+      "images": [
+        {
+          "file": "placeholders/tape-duplicator.svg",
+          "credit": "Original abstract example graphic for this repository",
+          "rights": "owned",
+          "rightsNote": "Applies only to this replacement SVG. Original deck imagery is omitted and requires separate clearance."
+        }
+      ]
+    },
+    {
+      "layout": "bleed",
+      "kicker": "VANCOUVER / MASS MARRIAGE",
+      "headline": [
+        "The music Vancouver",
+        "was overlooking."
+      ],
+      "body": "Isla dubbed 30 copies of Innocence, a tape of raw electronics by Melissa Paget’s Mass Marriage project.",
+      "alt": "Abstract placeholder for innocence. Isla dubbed 30 copies of Innocence, a noise tape by Mass Marriage.",
+      "sources": [
+        {
+          "title": "Daniel Rincón interview on starting Isla",
+          "url": "https://www.powmag.net/p/daniel-rincon-nap-interview-isla"
+        },
+        {
+          "title": "Isla’s official Innocence release",
+          "url": "https://isla.bandcamp.com/album/mass-marriage-innocence"
+        }
+      ],
+      "images": [
+        {
+          "file": "placeholders/innocence.svg",
+          "credit": "Original abstract example graphic for this repository",
+          "rights": "owned",
+          "rightsNote": "Applies only to this replacement SVG. Original deck imagery is omitted and requires separate clearance."
+        }
+      ]
+    },
+    {
+      "layout": "bleed",
+      "kicker": "MEXICO CITY + MIAMI / PICO",
+      "headline": [
+        "Daniel Rincón and",
+        "DJ Fitness are Pico."
+      ],
+      "body": "Isla once put Vancouver noise on tape. Now it’s putting out their cumbia-dub record, made between Mexico City and Miami.",
+      "alt": "Abstract placeholder for pico recording sessions. Daniel Rincón and DJ Fitness made Pico between Mexico City and Miami.",
+      "sources": [
+        {
+          "title": "Isla’s official Pico release notes and credits",
+          "url": "https://isla.bandcamp.com/album/pico"
+        },
+        {
+          "title": "Daniel Rincón interview on starting Isla",
+          "url": "https://www.powmag.net/p/daniel-rincon-nap-interview-isla"
+        }
+      ],
+      "images": [
+        {
+          "file": "placeholders/pico-duo.svg",
+          "credit": "Original abstract example graphic for this repository",
+          "rights": "owned",
+          "rightsNote": "Applies only to this replacement SVG. Original deck imagery is omitted and requires separate clearance."
+        }
+      ]
+    },
+    {
+      "layout": "feature",
+      "kicker": "THE SOUND / GUACHARACA",
+      "headline": [
+        "For an empty club.",
+        "Or the afters."
+      ],
+      "body": "A guacharaca is a grooved cane tube scraped with a wire fork. Pico brings that Colombian percussion into dub techno.",
+      "alt": "Abstract placeholder for guacharaca. The guacharaca brings a Colombian percussion sound to Pico’s dub techno.",
+      "sources": [
+        {
+          "title": "Isla’s official Pico release notes and credits",
+          "url": "https://isla.bandcamp.com/album/pico"
+        },
+        {
+          "title": "Banco de la República: guacharaca collection entry",
+          "url": "https://colecciones.banrepcultural.org/es/documento/guacharaca-tipo-de-objeto-fisico/63a069025d96b8790f2669fb"
+        }
+      ],
+      "images": [
+        {
+          "file": "placeholders/guacharaca.svg",
+          "credit": "Original abstract example graphic for this repository",
+          "rights": "owned",
+          "rightsNote": "Applies only to this replacement SVG. Original deck imagery is omitted and requires separate clearance."
+        }
+      ]
+    },
+    {
+      "layout": "support",
+      "kicker": "SUPPORT / ISLA",
+      "headline": [
+        "All 100 CDs sold out.",
+        "Buy the digital record."
+      ],
+      "body": "Get Pico directly from Isla on Bandcamp.",
+      "alt": "Abstract placeholder for pico release. The CD edition sold out. The digital release is available from Isla on Bandcamp.",
+      "sources": [
+        {
+          "title": "Isla’s official Pico release notes and credits",
+          "url": "https://isla.bandcamp.com/album/pico"
+        }
+      ],
+      "images": [
+        {
+          "file": "placeholders/pico-release.svg",
+          "credit": "Original abstract example graphic for this repository",
+          "rights": "owned",
+          "rightsNote": "Applies only to this replacement SVG. Original deck imagery is omitted and requires separate clearance."
+        }
+      ]
+    }
+  ]
+}
