@@ -6,7 +6,9 @@
   "description": "Turn a Music Nerd artist profile into an Instagram story carousel.",
   "scripts": {
     "research": "node src/research.mjs",
-    "render": "node src/render.mjs"
+    "render": "node src/render.mjs",
+    "render:record-notes": "node src/record-notes/render.mjs",
+    "test:record-notes": "node --test test/record-notes.test.mjs"
   },
   "devDependencies": {
     "playwright": "^1.65.1"

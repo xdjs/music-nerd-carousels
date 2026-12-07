@@ -1,0 +1,54 @@
+{
+  "format": "record-notes",
+  "schemaVersion": 1,
+  "slug": "synthetic-example",
+  "title": "Record Notes — renderer example",
+  "artist": "Fictional artist",
+  "caption": "This is an original, synthetic fixture for testing the Record Notes workflow. The artist and narrative are fictional; do not publish the deck as reporting.",
+  "tags": [],
+  "support": {
+    "label": "Example support destination",
+    "url": "https://example.com/",
+    "display": "example.com · sample only",
+    "checkedOn": "2026-12-07",
+    "placement": "In a real deck, put the verified artist or organizer link in the bio or a Story sticker."
+  },
+  "slides": [
+    {
+      "layout": "bleed",
+      "kicker": "Record Notes / Example only",
+      "headline": ["What changes", "when you hit rewind?"],
+      "body": "A fictional studio note about a loop, made for visual and navigation QA rather than publication.",
+      "alt": "Synthetic magenta rings and waveform; a fictional cover about a loop.",
+      "sources": [{"title": "Reserved example domain; no reporting claim", "url": "https://example.com/"}],
+      "images": [{
+        "file": "original-test-art.svg",
+        "credit": "Original geometry created for this repo fixture",
+        "rights": "owned",
+        "rightsNote": "Original SVG shapes; no third-party photograph, logo or artist image in this fixture art."
+      }]
+    },
+    {
+      "layout": "artifact",
+      "kicker": "The idea / Example only",
+      "headline": "Keep the small detail.",
+      "body": "A loop can give you time to notice what got buried on the first pass.",
+      "alt": "Synthetic waveform artwork, with a note about replaying a loop.",
+      "sources": [{"title": "Reserved example domain; no reporting claim", "url": "https://example.com/"}],
+      "images": [{
+        "file": "original-test-art.svg",
+        "credit": "Original geometry created for this repo fixture",
+        "rights": "owned",
+        "rightsNote": "Original pattern for local renderer QA."
+      }]
+    },
+    {
+      "layout": "support",
+      "kicker": "Support / Example only",
+      "headline": "End with one real action.",
+      "body": "Use the artist’s verified destination on a real story. This sample uses a reserved example URL.",
+      "alt": "Text-only test slide showing the final support destination.",
+      "sources": [{"title": "Reserved example domain; no reporting claim", "url": "https://example.com/"}]
+    }
+  ]
+}

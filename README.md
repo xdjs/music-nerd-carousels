@@ -21,3 +21,10 @@ npm run render -- carousels/pete-rango.json # out/<slug>/ slides + swipeable ind
 - Slide copy in `carousels/*.json` is written by hand for now.
 
 Collaborator photos under `research/*/catalog/` are not committed.
+
+## Two formats
+
+- **Artist Profile:** The original artist overview experiment (research + render commands above). Its templates and brand treatment are unchanged.
+- **Record Notes:** A focused editorial story with its own artwork and handoff, not a career timeline. Run `npm run render:record-notes -- examples/record-notes/sample.json` after `npm ci` (Google Chrome or Playwright Chromium required). See [Record Notes inputs and review workflow](docs/record-notes.md) and the [editorial skill](.agents/skills/music-nerd-carousel/SKILL.md).
+
+Draft images with outstanding permissions belong outside the Git checkout, and the output folder is ignored. Neither mode publishes to Instagram or hosts a review automatically.
