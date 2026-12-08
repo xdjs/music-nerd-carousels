@@ -13,7 +13,7 @@ const styles = `
   .bleed .visual0 { inset:0; }
   .bleed::before { content:""; position:absolute; inset:0; background:linear-gradient(180deg,#171617a8,transparent 26%,transparent 39%,#171617f5 84%,#171617 100%); z-index:1; }
   .bleed.strong::before { background:linear-gradient(180deg,#171617a8,transparent 26%,transparent 34%,#171617 73%,#171617 100%); }
-  .feature .visual0,.support .visual0 { top:145px; left:0; right:0; height:708px; }
+  .feature .visual0,.support:not(.bleed) .visual0 { top:145px; left:0; right:0; height:708px; }
   .artifact .visual0 { width:790px; height:790px; top:133px; left:145px; }
   .diptych .visual0 { top:145px; left:0; right:0; height:572px; }
   .diptych .visual1 { top:730px; left:68px; width:850px; height:193px; }
@@ -30,7 +30,7 @@ const visual = (im, j) => `<figure class="visual${j}"><img alt="" src="${esc(im.
 export function artwork(s, d, logo) {
   const destination = d.support.display ?? new URL(d.support.url).host + new URL(d.support.url).pathname;
   return `<!doctype html><html lang="en"><meta charset="utf-8"><style>${styles}</style>
-  <body><main class="slide ${s.layout}${s.images.length ? "" : " empty"}${s.bleedFade === "strong" ? " strong" : ""}">
+  <body><main class="slide ${s.layout}${s.imageTreatment === "full-bleed" ? " bleed" : ""}${s.images.length ? "" : " empty"}${s.bleedFade === "strong" ? " strong" : ""}">
   ${s.images.map(visual).join("")}
   <div class="brand"><img alt="" src="${logo}"><span>${esc(s.kicker)}</span></div>
   <div class="copy"><h1>${s.headline.map(esc).join("<br>")}</h1><p>${esc(s.body)}</p>
@@ -74,18 +74,95 @@ export function review(deck, names) {
   button:disabled { opacity:.4; cursor:default; }
   details { margin:14px 0; } summary { cursor:pointer; } pre { white-space:pre-wrap; font:inherit; }
   .support { min-height:24px; }
+  .mast { padding-bottom:12px; }
+  .mast p { margin:.2rem 0 0; }
+  @media (max-width: 560px) {
+    body { padding:0 0 22px; }
+    main { width:100%; }
+    .frame { width:100%; }
+    .rail { border-radius:0; }
+    .mast { padding:10px 16px 11px; }
+    .mast h1 { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); }
+    nav,main > p,details { margin-inline:16px; }
+  }
+  .video-card { position:relative; flex:0 0 100%; min-width:0; scroll-snap-align:start; scroll-snap-stop:always; overflow:hidden; }
+  .video-card img { display:block; }
+  .video-action { position:absolute; inset:0; display:grid; place-items:start center; padding-top:44%; pointer-events:none; }
+  .video-toggle { pointer-events:auto; display:flex; gap:8px; align-items:center; min-height:50px; padding-inline:20px; background:#ff75d8; color:#171617; border-radius:999px; box-shadow:0 3px 20px #0008; font-weight:800; }
+  .video-player { position:absolute; inset:0; background:#171617f5; display:flex; flex-direction:column; justify-content:center; }
+  .video-player[hidden] { display:none; }
+  .native-cell { position:relative; flex:0 0 100%; min-width:0; height:100%; overflow:hidden; scroll-snap-align:start; scroll-snap-stop:always; background:#171617; }
+  .native-cell video { display:block; width:100%; height:100%; object-fit:cover; }
+  .native-mute { position:absolute; bottom:12px; right:12px; border-radius:999px; background:#171617e8; font-size:13px; }
+  .native-mute:focus-visible { outline:2px solid #ff75d8; }
+  .video-slot video { display:block; width:100%; max-height:100%; aspect-ratio:4/5; object-fit:contain; }
+  .video-player:has(video) .video-slot { min-height:0; flex:1; }
+  .video-context { position:absolute; inset:auto 12px 70px; margin:0; padding:8px 12px; background:#171617e0; border-radius:8px; pointer-events:none; }
+  .video-action a { text-decoration:none; }
+  .video-slot iframe { display:block; width:100%; aspect-ratio:16/9; border:0; }
+  .video-links { display:flex; padding:12px; align-items:center; justify-content:space-between; gap:10px; }
+  .video-links a { padding:8px; }
 </style>
-<body><main><div class="kicker">MUSIC NERD / RECORD NOTES</div><h1>${esc(deck.title)}</h1>
-<p class="status">Review proof${deck.pending.length ? " · image permissions pending" : ""}</p>
+<body><main><header class="mast"><div class="kicker">MUSIC NERD / RECORD NOTES</div><h1>${esc(deck.title)}</h1>
+<p class="status">Review proof${deck.pending.length ? " · media permissions pending" : ""}</p></header>
 <div class="frame"><div class="rail" tabindex="0" aria-label="Carousel slides">
-${names.map((name, i) => `<img src="${esc(name)}" alt="${esc(deck.slides[i].alt)}" draggable="false">`).join("\n")}
+${names.map((name,i)=>{
+ const slide=deck.slides[i], v=slide.previewVideo;
+ const poster=`<img src="${esc(name)}" alt="${esc(slide.alt)}" draggable="false">`;
+ if(!v)return poster;
+ if(v.kind==="local")return `<section class="native-cell" aria-label="${esc(v.title)}"><video src="${esc(v.outputName)}" poster="${esc(name)}" playsinline muted loop preload="metadata" aria-label="${esc(slide.alt)}"></video><button type="button" class="native-mute" aria-label="Unmute video">Unmute</button></section>`;
+ if(v.kind==="link")return `<section class="video-card" aria-label="${esc(v.title)}">${poster}<div class="video-action"><a class="video-toggle" href="${esc(v.watchUrl)}" target="_blank" rel="noopener">Watch source video</a></div></section>`;
+ const url=v.kind==="local" ? v.outputName : "https://www.youtube-nocookie.com/embed/"+v.youtubeId+"?"+(v.start ? "start="+v.start+"&" : "")+"autoplay=1&playsinline=1";
+ return `<section class="video-card" aria-label="${esc(v.title)}">${poster}
+ <div class="video-action"><button class="video-toggle" type="button" aria-expanded="false" aria-controls="video-${i}" data-video-kind="${v.kind}" data-video-url="${esc(url)}" data-video-title="${esc(v.title)}">▶ Play video</button></div>
+ <div class="video-player" id="video-${i}" hidden><div class="video-slot"></div>${v.overlay ? '<p class="video-context">'+esc(v.overlay)+'</p>' : ''}<div class="video-links"><button class="video-close" type="button">Back to slide</button><a href="${esc(v.watchUrl ?? v.source)}" target="_blank" rel="noopener">${v.kind==="youtube" ? "Watch on YouTube" : "Video source"}</a></div></div></section>`;
+}).join("\n")}
 </div><output aria-live="polite" id="count"></output></div>
 <nav aria-label="Slide navigation"><button id="prev" type="button">Previous</button><button id="next" type="button">Next</button></nav>
-<p class="support">${support}</p><details><summary>Draft caption</summary><pre>${esc(deck.caption)}</pre><p>${support}</p></details>
+<p class="support">${support}</p><details><summary>Draft caption</summary><pre>${esc(deck.caption)}</pre></details>
 </main><script>
  const rail=document.querySelector('.rail'),prev=document.querySelector('#prev'),next=document.querySelector('#next'),count=document.querySelector('#count'),n=rail.children.length;
+ const nativeCells=[...rail.querySelectorAll('.native-cell')];
+ let storyMuted=true;
+ for(const card of nativeCells)card.querySelector('button').onclick=()=>{
+   const video=card.querySelector('video');storyMuted=!video.muted;video.muted=storyMuted;
+   card.querySelector('button').textContent=storyMuted?'Unmute':'Mute';
+   card.querySelector('button').setAttribute('aria-label',storyMuted?'Unmute video':'Mute video');
+   video.play().catch(()=>{});
+ };
+ function syncNative(i) {
+   for(const card of nativeCells){
+     const active=rail.children[i]===card,video=card.querySelector('video'),button=card.querySelector('button');
+     card.inert=!active;
+     if(active){video.muted=storyMuted;button.textContent=storyMuted?'Unmute':'Mute';button.setAttribute('aria-label',storyMuted?'Unmute video':'Mute video');if(video.paused)video.play().catch(()=>{});}
+     else{video.pause();if(video.currentTime>0)video.currentTime=0;}
+   }
+ }
+ const cards=[...rail.querySelectorAll('.video-card')];
+ function closeVideo(card,focus=false){
+   const toggle=card.querySelector('.video-toggle'), panel=card.querySelector('.video-player');
+   if(!panel||panel.hidden)return;
+   panel.querySelector('.video-slot').replaceChildren(); panel.hidden=true; toggle.setAttribute('aria-expanded','false');
+   if(focus)toggle.focus({preventScroll:true});
+ }
+ for(const card of cards){
+   const toggle=card.querySelector('button.video-toggle'), panel=card.querySelector('.video-player');
+   if(!toggle)continue;
+   const close=panel.querySelector('.video-close');
+   close.onclick=()=>closeVideo(card,true);
+   panel.onkeydown=e=>{if(e.key==='Escape'){e.stopPropagation();closeVideo(card,true);}};
+   toggle.onclick=()=>{
+     if(!panel.hidden)return;
+     const local=toggle.dataset.videoKind==='local', player=document.createElement(local?'video':'iframe');
+     player.src=toggle.dataset.videoUrl;
+     if(local){player.controls=true;player.playsInline=true;player.setAttribute('aria-label',toggle.dataset.videoTitle);}
+     else{player.title=toggle.dataset.videoTitle;player.referrerPolicy='strict-origin-when-cross-origin';player.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';player.allowFullscreen=true;}
+     panel.querySelector('.video-slot').append(player);panel.hidden=false;toggle.setAttribute('aria-expanded','true');close.focus({preventScroll:true});
+     if(local)player.play().catch(()=>{});
+   };
+ }
  function at(){return Math.max(0,Math.min(n-1,Math.round(rail.scrollLeft/(rail.clientWidth||1))))}
- function reflect(){let i=at();count.textContent=(i+1)+' / '+n;prev.disabled=i===0;next.disabled=i===n-1;}
+ function reflect(){let i=at();count.textContent=(i+1)+' / '+n;prev.disabled=i===0;next.disabled=i===n-1;syncNative(i);cards.forEach(card=>{const active=rail.children[i]===card;card.inert=!active;if(!active)closeVideo(card);});}
  function go(i, smooth=true){rail.scrollTo({left:Math.min(n-1,Math.max(0,i))*rail.clientWidth,behavior:smooth&&!matchMedia('(prefers-reduced-motion: reduce)').matches?'smooth':'instant'});if(!smooth)reflect()}
  prev.onclick=()=>go(at()-1);next.onclick=()=>go(at()+1);rail.onscroll=reflect;
  rail.onkeydown=(e)=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();go(at()+(e.key==='ArrowRight'?1:-1))}};
@@ -98,9 +175,10 @@ export function bundleText(d) {
   return {
     "Caption and tags.txt": `CAPTION\n\n${d.caption}\n\nTAGS\n${d.tags.join("\n") || "(none supplied)"}\n\nSUPPORT LINK\n${d.support.label}: ${d.support.url}\nPlacement: ${d.support.placement}\n`,
     "Alt text.txt": d.slides.map((s,i) => `${i+1}. ${s.alt}`).join("\n\n") + "\n",
-    "Sources and rights.txt": `${d.title} · ${d.artist}\n${d.pending.length ? "PRIVATE REVIEW ONLY: image permissions pending. Do not publish.\n" : "Rights status is supplied by the editor, not independently certified. Review credits before publication.\n"}
+    "Sources and rights.txt": `${d.title} · ${d.artist}\n${d.pending.length ? "PRIVATE REVIEW ONLY: media permissions pending. Do not publish.\n" : "Rights status is supplied by the editor, not independently certified. Review credits before publication.\n"}
 Support: ${d.support.label}\n${d.support.url}\nAvailability checked: ${d.support.checkedOn}\n${d.slides.map((s,i)=>`\nSlide ${i+1}: ${s.headline.join(" ")}\n` +
       s.sources.map(c=>`Source: ${c.title} · ${c.url}`).join("\n") +
+      (s.previewVideo ? `\nReview-only video: ${s.previewVideo.title} · ${s.previewVideo.credit} · ${s.previewVideo.watchUrl ?? s.previewVideo.source}\n${s.previewVideo.kind === 'local' ? 'Video/audio rights: '+s.previewVideo.rights+' · '+s.previewVideo.rightsNote : 'Embedding or linking is not permission to repost video or audio.'}\n` : "") +
       s.images.map(im=>`\nImage credit: ${im.credit} · ${im.rights}\nRights note: ${im.rightsNote}${im.source ? `\nImage source: ${im.source}` : ""}`).join("")).join("\n")}\n`,
   };
 }

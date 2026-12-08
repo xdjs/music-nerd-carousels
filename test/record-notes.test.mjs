@@ -15,6 +15,11 @@ const fixture = () => structuredClone(original);
 
 test("strictly separates Record Notes from the existing artist profiles", () => {
   assert.equal(validateRecordNotes(fixture()).slides.length, 3);
+  const full = fixture();
+  full.slides[2].imageTreatment = "full-bleed";
+  assert.throws(() => validateRecordNotes(full), /support needs one image/);
+  full.slides[2].images = full.slides[0].images;
+  assert.equal(validateRecordNotes(full).slides[2].imageTreatment, "full-bleed");
   const contrast = fixture(); contrast.slides[0].bleedFade = "strong";
   assert.equal(validateRecordNotes(contrast).slides[0].bleedFade, "strong");
   contrast.slides[1].bleedFade = "strong";
@@ -31,7 +36,7 @@ test("enforces traceable image rights and blocks rights-pending publish bundles"
   const result = validateRecordNotes(d);
   assert.equal(result.pending.length, 1);
   assert.match(bundleText(result)["Sources and rights.txt"], /PRIVATE REVIEW ONLY/);
-  assert.throws(() => validateRecordNotes(d, { publishPack: true }), /unresolved image rights/);
+  assert.throws(() => validateRecordNotes(d, { publishPack: true }), /unresolved media rights/);
   d.slides[0].images[0].rights = "private";
   assert.throws(() => validateRecordNotes(d), /rights/);
 });
@@ -51,6 +56,31 @@ test("escapes review content and does not expose image file paths", () => {
   assert.ok(!html.includes("<script>alert(1)</script>"));
   assert.ok(!html.includes("original-test-art.svg"));
   assert.match(html, /scroll-snap-type:x mandatory/);
+});
+
+test("supports an opt-in official video without loading an iframe on arrival", () => {
+  const d=fixture();d.slides[0].previewVideo={youtubeId:"mzu5kHKFkqs",title:"Boiler Room Lagos",credit:"Boiler Room",start:20};
+  const deck=validateRecordNotes(d);const html=review(deck,["01.png","02.png","03.png"]);
+  assert.match(html,/data-video-url="https:\/\/www.youtube-nocookie.com\/embed\/mzu5kHKFkqs\?start=20&amp;autoplay=1&amp;playsinline=1"/);
+  assert.ok(!html.includes("<iframe"));
+  assert.match(bundleText(deck)["Sources and rights.txt"],/not permission to repost/);
+  d.slides[0].previewVideo.youtubeId="https://bad.example";assert.throws(()=>validateRecordNotes(d),/previewVideo/);
+});
+
+test("other hosts keep their original link and export requires cleared audio and video", () => {
+  const d=fixture(), names=["01.png","02.png","03.png"];
+  d.slides[0].previewVideo={watchUrl:"https://www.instagram.com/reel/example/",title:"Dance clip",credit:"Original dancer"};
+  let deck=validateRecordNotes(d);
+  assert.match(review(deck,names),/class="video-toggle" href="https:\/\/www.instagram.com\/reel\/example\/"/);
+  assert.throws(()=>validateRecordNotes(d,{publishPack:true}),/source-only/);
+  d.slides[0].previewVideo={file:"assets/test.mp4",source:"https://example.org/clip",title:"Clip",credit:"Artist",rights:"pending",rightsNote:"Need permission for soundtrack",overlay:"Look at the percussionist"};
+  assert.ok(validateRecordNotes(d).pending.some(x=>x.endsWith(".previewVideo")));
+  assert.throws(()=>validateRecordNotes(d,{publishPack:true}),/unresolved media rights/);
+  d.slides[0].previewVideo.rights="owned";
+  d.slides[0].previewVideo.file="../outside.mp4";
+  assert.throws(()=>validateRecordNotes(d),/under the deck directory/);
+  d.slides[0].previewVideo.file="assets/test.mp4";
+  assert.equal(validateRecordNotes(d,{publishPack:true}).slides[0].previewVideo.kind,"local");
 });
 
 test("blocks directory escapes including symlinks", async () => {
@@ -91,7 +121,12 @@ test("renders full-size images and verifies mobile viewer navigation", async () 
     await page.locator(".rail").press("ArrowRight");
     await page.waitForFunction(() => document.querySelector("#count").textContent === "3 / 3");
     assert.ok(await page.getByRole("button", {name:"Next"}).isDisabled());
-    assert.equal(await page.getByRole("link", {name: "Example support destination"}).first().getAttribute("href"), "https://example.com/");
+    const support = page.getByRole("link", {name: "Example support destination", exact:true});
+    await page.getByText("Draft caption", {exact:true}).click();
+    assert.equal(await support.count(), 1);
+    assert.equal(await support.getAttribute("href"), "https://example.com/");
+    await support.focus();
+    assert.equal(await support.evaluate(el => el === document.activeElement), true);
     await page.goto(pathToFileURL(join(out, "index.html")).href + "?slide=2");
     await page.waitForFunction(() => document.querySelector("#count").textContent === "2 / 3");
   } finally {

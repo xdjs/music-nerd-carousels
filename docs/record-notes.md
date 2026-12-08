@@ -38,10 +38,28 @@ If `--out` is omitted the output is `out/record-notes/<slug>/`. Choose a new fol
 | `artifact` | One square inset for a gallery contribution, sleeve or artifact whose integrity matters. |
 | `diptych` | A full-width main image and one smaller original document/screenshot detail. |
 | `type` | A text-led beat, e.g. when there is no asset that meets the rights bar. |
-| `support` | Final action and visible destination, optionally with an artifact/photo. |
+| `support` | Final action and visible destination, optionally with an artifact/photo. Set `"imageTreatment":"full-bleed"` on a one-image support card when the story calls for edge-to-edge images. |
 
 The text size and fixed pink outline are shared; the renderer rejects overflow instead of shrinking text to force a card to fit. Title typography uses native system bold, meaning San Francisco on an Apple desktop where the browser resolves to it; non-Apple hosts use their own system font. No Apple fonts are bundled. Numbering belongs in the viewer, not the PNG. No layout knob changes Artist Profile.
 
 ## Rights and handoff
 
 An image status is `owned`, `licensed`, `public-domain` or `pending`. Record attribution, source and the specific permission or provenance in the deck. Credit alone does not grant reuse. An unresolved draft renders for **private review only**, with that status marked inside the preview and source memo. `--publish-pack` rejects any unresolved image; it neither certifies the editor’s rights claims nor posts anything. Don’t commit raw submissions, uncleared private imagery or restricted source notes to a public repo. The example is synthetic and is not a post or a purchase recommendation.
+
+
+### Native video in the Instagram-style swipe review
+
+Use an edited local MP4 for the actual review. Video is a full 4:5 card and starts muted on arrival; it loops, has a sound toggle, and pauses when you leave the card. Embed/link modes below require `--reference-proof` and are for source research only, not an Instagram proof. A rights-pending excerpt can be used only in an authorized private draft; `--publish-pack` rejects it.
+
+Use one mode per card. The numbered PNG is the full-bleed poster; video plays on the card and stops when leaving it.
+
+- **Official YouTube:** `"previewVideo":{"youtubeId":"abcdefghijk","title":"Artist live","credit":"Official artist channel","start":3,"overlay":"Watch the percussionist enter."}`. Check the cue against the footage. The privacy-enhanced embed loads on tap and keeps a direct source fallback.
+- **Instagram, Vimeo, archive, or other provider:** `"previewVideo":{"watchUrl":"https://example.org/performance","title":"Artist live","credit":"Artist archive"}`. The source opens from the card. Don’t imply an untested embed works.
+- **Cleared local MP4:** `"previewVideo":{"file":"assets/artist-live.mp4","source":"https://example.org/performance","title":"Artist live","credit":"Artist archive","rights":"licensed","rightsNote":"Written permission covers the clip and its soundtrack on Instagram."}`. The renderer copies the edited MP4 into the pack under the corresponding slide number and plays it natively in review. Use the MP4 in that position when assembling the Instagram post, not its poster. Keep to the approved 4:5 design, H.264/AAC, and test sound, crop, and captions.
+
+An optional `overlay` on the legacy YouTube reference is for reference only. For native MP4s bake the text into the edit before rendering, so the review and upload asset are identical. For publication, use your editing tool to bake essential text/captions into the cleared clip before rendering the pack. Source-only previews are blocked from `--publish-pack` until replaced with cleared MP4s or intentionally converted to stills. An official embed does not clear reuse of either footage or audio.
+
+## Support destination
+
+- Check Subvert first for a live, actionable artist or label listing. Prefer the exact featured release on Subvert, or a verified artist storefront with a concrete way to support them when appropriate. Do not swap a direct link to the featured release for an unrelated listing. If Subvert has no relevant actionable listing, fall back to an official artist/label shop, Bandcamp, or another verified direct-support destination. Record the verified URL and the check date.
+- Name the support action and destination in the last slide’s alt text without reading out a raw URL. Put the actual link in the caption handoff and provide one clearly named, keyboard-reachable link in the viewer. Include essential text baked into artwork in the alt text or a separate readable text version if it is not already available as text; for video describe what matters in both picture and sound.

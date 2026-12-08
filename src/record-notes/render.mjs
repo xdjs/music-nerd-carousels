@@ -1,31 +1,35 @@
 import { chromium } from "playwright";
-import { mkdir, mkdtemp, readFile, rename, rm, writeFile, lstat } from "node:fs/promises";
+import { mkdir, mkdtemp, readFile, copyFile, rename, rm, writeFile, lstat } from "node:fs/promises";
 import { dirname, join, resolve } from "node:path";
 import { loadRecordNotes } from "./spec.mjs";
 import { artwork, bundleText, checkArtwork, esc, review, W, H } from "./templates.mjs";
 
 const [input, ...args] = process.argv.slice(2);
 if (!input || input === "--help") {
-  console.log("Usage: npm run render:record-notes -- <deck.json> [--out <new-directory>] [--publish-pack]");
+  console.log("Usage: npm run render:record-notes -- <deck.json> [--out <new-directory>] [--publish-pack] [--reference-proof]");
   process.exitCode = input ? 0 : 1;
 } else {
   try {
-    let output, publishPack = false;
+    let output, publishPack = false, referenceProof = false;
     while (args.length) {
       const flag = args.shift();
       if (flag === "--publish-pack") publishPack = true;
+      else if (flag === "--reference-proof") referenceProof = true;
       else if (flag === "--out" && args[0] && !args[0].startsWith("--") && !output) output = args.shift();
       else throw new Error(`Unexpected argument: ${flag}`);
     }
-    await run(input, { output, publishPack });
+    await run(input, { output, publishPack, referenceProof });
   } catch (e) {
     console.error(e.message);
     process.exitCode = 1;
   }
 }
 
-async function run(input, { output, publishPack }) {
+async function run(input, { output, publishPack, referenceProof }) {
   const deck = await loadRecordNotes(input, { publishPack });
+  if (!referenceProof && deck.slides.some(s => s.previewVideo && s.previewVideo.kind !== "local")) {
+    throw new Error("Social reviews must use actual edited MP4s, not embeds or source links. Use --reference-proof only for research.");
+  }
   const out = resolve(output ?? join("out", "record-notes", deck.slug));
   await ensureNew(out);
   const logo = "data:image/png;base64," + (await readFile(new URL("../../assets/record-notes/glasses.png", import.meta.url))).toString("base64");
@@ -44,6 +48,7 @@ async function run(input, { output, publishPack }) {
       const name = String(i + 1).padStart(2, "0") + ".png";
       const png = await page.screenshot({ path: join(temp, name), animations: "disabled" });
       names.push(name);
+      if (s.previewVideo?.kind === "local") await copyFile(s.previewVideo.localPath,join(temp,s.previewVideo.outputName));
       thumbs.push(`<img src="data:image/png;base64,${png.toString("base64")}" alt="${esc(s.alt)}">`);
     }
     await page.setViewportSize({ width: 1152, height: 420 });
